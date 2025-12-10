@@ -1,0 +1,169 @@
+/* Grundlayout */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Kopfbereich */
+header {
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #222;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* KPI Bereich */
+.kpi-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.kpi-box {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.kpi-box i {
+    font-size: 26px;
+    color: #0077ff;
+    margin-bottom: 10px;
+}
+
+.kpi-number {
+    display: block;
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+.kpi-label {
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 1px;
+}
+
+/* Ranking Liste */
+.ranking-section {
+    margin-top: 40px;
+}
+
+.ranking-section h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.ranking-list {
+    margin-top: 20px;
+}
+
+.bar-item {
+    background: #e9ecf1;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.bar-item::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: calc(var(--leads) * 2%);
+    background: #0077ff;
+    opacity: 0.2;
+}
+
+.bar-item .name {
+    font-size: 14px;
+}
+
+.bar-item .value {
+    float: right;
+    font-weight: bold;
+}
+
+/* Farbgruppen für Kategorien */
+.top-performer {
+    border-left: 5px solid #1ea542;
+}
+
+.target-achieved {
+    border-left: 5px solid #1e80ff;
+}
+
+.observation {
+    border-left: 5px solid #ffb400;
+}
+
+.under-performer {
+    border-left: 5px solid #ff5252;
+}
+
+/* Executive Summary */
+.summary-section {
+    margin-top: 50px;
+}
+
+.summary-section h2 {
+    font-size: 22px;
+}
+
+.summary-box {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.summary-box h3 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.win-box {
+    border-left: 6px solid #1ea542;
+}
+
+.risk-box {
+    border-left: 6px solid #ffb400;
+}
+
+.recommendation-box {
+    border-left: 6px solid #0077ff;
+}
+
+.summary-box ul {
+    padding-left: 18px;
+}
+
+.summary-box li {
+    margin-bottom: 6px;
+}
